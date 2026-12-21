@@ -1,0 +1,35 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+Architectures: amd64 arm64 armhf i386 loong64 ppc64 ppc64el riscv64
+Date: Mon, 21 Dec 2026 17:00:33 +0000
+Label: codexer
+Origin: codexer
+MD5Sum:
+ 5e8439c81abe7d95ae08cb74634182cc             3938 Packages
+ ca946e1f92d138b7042eeb9cd7f3c2ba             1151 Packages.gz
+SHA1:
+ 9258a7855c5ab38d2a5b185fab7945a76af932ac             3938 Packages
+ e2001c7c04dac6ce12fa784d31e254b1f4a5aa86             1151 Packages.gz
+SHA256:
+ c78082ab54c30aa7bd7af8cbfbe359ca28a69aba3f633745b68212f8a9da27ec             3938 Packages
+ 5ad0a9880bdc992a9b87c77bc2c4d5ed0ce017d3acec701310c788e1580d9a65             1151 Packages.gz
+SHA512:
+ 76aa4e95aa707a3381f3ce00ef76eb86f58fe8e0f36aa1c0d9687a48233a17fab19fa9c0f0a7a07e3a70e430f069225aecd3cd2d8e4a33cf612105bb56e37292             3938 Packages
+ 5053c1d195c976c70f2f020698acc924a59adea99e540c22a4c3805588b0dc24344e9c43e7e0f25240b9fdd06d61b1b563ec0c0187a08d5a1e93951f89c9bd4e             1151 Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCAAdFiEEAk9e5/QEaXA3d971B560WIe8P+EFAmspWzEACgkQB560WIe8
+P+HxNA/9FiSn4US13awj3mVA54Jpc9qVpN+CIQde/oHErcB7jJ6Tb5Z1EwmpIAhz
+MKHRTIGCPmPXYwzM9P8oSQQYvPqyCDHdaPVZFi7igTCEB80CB8XEXtwc7LuE5gts
+WIqbXhv/kwdSv2j12053b4TGplh18fACrjAITN8FNk6brkCx79inqEPY8g6WjcEE
+FBoQf3pIX53/fBiL8mwjkh6TmVAYilSFciNiba3OW7lQStxhyEbP8cBzGcFjQcLZ
+9OkVLh+Xr/bIOnHzOddALf33bqXhIE2DW8XPE4MLvVTCYuZJ6YB/N4tIxE9mTNqe
+ueYogSt6oO/UEf5P6+9EnV7DThsGO11a/tWmt+73SPc6ZyCxJnFXcqFG/a993I4Z
+dCmAo6etLLMUFbU3RN7uZzgNo2j5gHaLT7+M7/+6wVdh2g1MqI+z++D3GqFf2VCr
+DTzNVLbGUWTEYEIh6ZZWhH+mZMGvWIxjvKp3EdsWn9zJdzueKnI0iXuE3lFrL2pq
+J5fe+GTl3QeaXs3vdYgHMzCGmrUlZkM+a6P54sb+kDFWu/9aVrGnIczSAkSsozSx
+6p4TarpUqG8n5fvPndpLMsw9GuyrNorMuSBWiZrRaGkJXXoCpF0q3Mn1kSa4fM9A
+PHmnGfrLv/soT9Klx0LyL7EZbz/EpbQJ2bGBvOabk2k37c6X/4c=
+=nn35
+-----END PGP SIGNATURE-----

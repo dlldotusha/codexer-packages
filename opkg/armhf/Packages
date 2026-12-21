@@ -1,0 +1,13 @@
+Package: codexer
+Architecture: armhf
+Description: Manage Codex CLI accounts and quotas in the terminal.
+Maintainer: B2B AI SaaS LLC <B2BAISaaSLLC@users.noreply.github.com>
+Priority: optional
+Version: 0.0.0-1
+Homepage: https://github.com/dlldotusha/codexer
+License: AGPL-3.0-only
+Installed-Size: 4132
+Filename: codexer_0.0.0-1_armhf.ipk
+Size: 2119539
+SHA256sum: 5f3c34f21c91a1b379a798f05fe7b2370154addddd10980fe5f43c207fdecc95
+
