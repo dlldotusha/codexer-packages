@@ -1,111 +1,111 @@
 Package: codexer
-Version: 0.0.0-1
+Version: 0.0.0-2
 Architecture: riscv64
-Maintainer: B2B AI SaaS LLC <B2BAISaaSLLC@users.noreply.github.com>
-Installed-Size: 4359
-Filename: ./codexer_0.0.0-1_riscv64.deb
-Size: 2203110
-MD5sum: a9fb66b1485cc4cd8318bfa264a2751e
-SHA1: 6da15e54e4e3573ad3dcb54c5db7c354219c4a3e
-SHA256: 64c2dcdfc66cf75b477b6ba7b30cba240816bf6e0298068d33d13ee834c3c051
+Maintainer: dlldotusha <120504611+dlldotusha@users.noreply.github.com>
+Installed-Size: 4426
+Filename: ./codexer_0.0.0-2_riscv64.deb
+Size: 2239724
+MD5sum: 3eb25aa552bb88991815465b05705f87
+SHA1: 3842a9b8e43736124fc5f50933c07f8f823619a8
+SHA256: 41d710f40a0cad56a1da7ddde0c807e6f4bcedc9622678044d4055b34ff175de
 Priority: optional
 Homepage: https://github.com/dlldotusha/codexer
 Description: Manage Codex CLI accounts and quotas in the terminal.
 
 Package: codexer
-Version: 0.0.0-1
+Version: 0.0.0-2
 Architecture: ppc64el
-Maintainer: B2B AI SaaS LLC <B2BAISaaSLLC@users.noreply.github.com>
-Installed-Size: 5474
-Filename: ./codexer_0.0.0-1_ppc64el.deb
-Size: 2341496
-MD5sum: f6a1cd1996189fdbf34686deda6196cf
-SHA1: 5366f0048f876e26eb835efb907e86ad1ebf6f82
-SHA256: db21f14a0f9638433f326e7c26416919b3daa181d7c93a159a02cc01ddac9677
+Maintainer: dlldotusha <120504611+dlldotusha@users.noreply.github.com>
+Installed-Size: 5564
+Filename: ./codexer_0.0.0-2_ppc64el.deb
+Size: 2383266
+MD5sum: fd6acd56f3918fd86e29c10e9d10e35c
+SHA1: 2902807a3047b3b3be2324515f952fa36d045a6e
+SHA256: 2ca916e219a02f80522d4d4262980a1cdd53767c5963b327b9960d6537a091b1
 Priority: optional
 Homepage: https://github.com/dlldotusha/codexer
 Description: Manage Codex CLI accounts and quotas in the terminal.
 
 Package: codexer
-Version: 0.0.0-1
+Version: 0.0.0-2
 Architecture: ppc64
-Maintainer: B2B AI SaaS LLC <B2BAISaaSLLC@users.noreply.github.com>
-Installed-Size: 5507
-Filename: ./codexer_0.0.0-1_ppc64.deb
-Size: 2350010
-MD5sum: 65460299ea2b2aab1a092cdd1f293064
-SHA1: 37fc665fb5694bee52d8bfe89b7364764473253c
-SHA256: ed26c26ff7eca2aba2dfe33bb7b9961008121ce9e905ebaf8af04bd6fdff60a4
+Maintainer: dlldotusha <120504611+dlldotusha@users.noreply.github.com>
+Installed-Size: 5583
+Filename: ./codexer_0.0.0-2_ppc64.deb
+Size: 2385268
+MD5sum: 0275538cd62c5f7074e86375238e9728
+SHA1: 379a2615fb6803ee9fc36338c9132ab8fdd023fc
+SHA256: f782afc827cefff8b27820c31976b5026babfcdb0ad4d188765ffc217f273015
 Priority: optional
 Homepage: https://github.com/dlldotusha/codexer
 Description: Manage Codex CLI accounts and quotas in the terminal.
 
 Package: codexer
-Version: 0.0.0-1
+Version: 0.0.0-2
 Architecture: loong64
-Maintainer: B2B AI SaaS LLC <B2BAISaaSLLC@users.noreply.github.com>
-Installed-Size: 4605
-Filename: ./codexer_0.0.0-1_loong64.deb
-Size: 2160002
-MD5sum: 5b066e8259f548f4b7e933a329219ecf
-SHA1: 84d8dbe1473d86b32c1feff5b614f269dcd511ba
-SHA256: 616c9541ca70551948d3d1bf80e75f982142834ece8b534198f77c870b73a11d
+Maintainer: dlldotusha <120504611+dlldotusha@users.noreply.github.com>
+Installed-Size: 4671
+Filename: ./codexer_0.0.0-2_loong64.deb
+Size: 2192060
+MD5sum: 19d267aa3a4291b9df0a456a4ee39ec3
+SHA1: b8539ee38b599f02821cf71a3475148c1db903b8
+SHA256: dc788ef68858bddc6c3b8ff643851bd9bcfdbb913cb443ff2be9f74f868f17a2
 Priority: optional
 Homepage: https://github.com/dlldotusha/codexer
 Description: Manage Codex CLI accounts and quotas in the terminal.
 
 Package: codexer
-Version: 0.0.0-1
+Version: 0.0.0-2
 Architecture: i386
-Maintainer: B2B AI SaaS LLC <B2BAISaaSLLC@users.noreply.github.com>
-Installed-Size: 4646
-Filename: ./codexer_0.0.0-1_i386.deb
-Size: 2334236
-MD5sum: eeadd0d939c0ecc518eca27907791aea
-SHA1: 0f2cfb5fa19267ca9033205783020939374fb5e4
-SHA256: af9d50fb88b6bacdb3b4d52d8173b4ff23fa80092369e426c6b40e7fa820ac5c
+Maintainer: dlldotusha <120504611+dlldotusha@users.noreply.github.com>
+Installed-Size: 4727
+Filename: ./codexer_0.0.0-2_i386.deb
+Size: 2373034
+MD5sum: aafd2c05067cd63be88f626ae07a2cf6
+SHA1: 501dcc5be371ec793e0be6d5a6a71022848441bc
+SHA256: d2c0f70729a2ffcd114498455b38ee91d9df22283f4357a6706e9462a570bc99
 Priority: optional
 Homepage: https://github.com/dlldotusha/codexer
 Description: Manage Codex CLI accounts and quotas in the terminal.
 
 Package: codexer
-Version: 0.0.0-1
+Version: 0.0.0-2
 Architecture: armhf
-Maintainer: B2B AI SaaS LLC <B2BAISaaSLLC@users.noreply.github.com>
-Installed-Size: 4132
-Filename: ./codexer_0.0.0-1_armhf.deb
-Size: 2078382
-MD5sum: 4efd8c1c67bc28b6001f7584e2ee7d2f
-SHA1: 41be8ca588a8a92b46d8cdfe905ed559016f98cb
-SHA256: 6c7c730bee12cce5913546e94f1e9dd81de7656d8dbc0f0c6a1eb9c1b8fee8a6
+Maintainer: dlldotusha <120504611+dlldotusha@users.noreply.github.com>
+Installed-Size: 4204
+Filename: ./codexer_0.0.0-2_armhf.deb
+Size: 2112832
+MD5sum: d960cdc05775ff22ff3ed79285b6d8e6
+SHA1: 19b36862cc1970daf3f4e970855e0fbd206663ff
+SHA256: ddbc27f04ed6fb70a65bcb8e473757c0bb1db18b4c7e47893df9dfa13f280d46
 Priority: optional
 Homepage: https://github.com/dlldotusha/codexer
 Description: Manage Codex CLI accounts and quotas in the terminal.
 
 Package: codexer
-Version: 0.0.0-1
+Version: 0.0.0-2
 Architecture: arm64
-Maintainer: B2B AI SaaS LLC <B2BAISaaSLLC@users.noreply.github.com>
-Installed-Size: 4644
-Filename: ./codexer_0.0.0-1_arm64.deb
-Size: 2287994
-MD5sum: 873f9e672a76ab9ffd34385c3f729cd2
-SHA1: 8bff10df6799426558cf85a235a745a82eb0dfe5
-SHA256: 91b96e36152a6cb2da62cd7dd33e2e5a9ae2a7e38604b1d22f4e8408dcfa4996
+Maintainer: dlldotusha <120504611+dlldotusha@users.noreply.github.com>
+Installed-Size: 4717
+Filename: ./codexer_0.0.0-2_arm64.deb
+Size: 2323662
+MD5sum: a17658e81783f1e8652fa8ac41285376
+SHA1: 67ecd8493a15d69c05ff3085cb8802bef501bedc
+SHA256: d91e033703d6bdf2d748088703574949095e7cb8dded8d2fb0e9fcbaed5a1f62
 Priority: optional
 Homepage: https://github.com/dlldotusha/codexer
 Description: Manage Codex CLI accounts and quotas in the terminal.
 
 Package: codexer
-Version: 0.0.0-1
+Version: 0.0.0-2
 Architecture: amd64
-Maintainer: B2B AI SaaS LLC <B2BAISaaSLLC@users.noreply.github.com>
-Installed-Size: 5180
-Filename: ./codexer_0.0.0-1_amd64.deb
-Size: 2420188
-MD5sum: 48fdb764e000822222d8ad21e3f79c27
-SHA1: 8dc6cf57b2eb565a86e54d2b80e679c839198d9f
-SHA256: f4908df1af5511f7f4dbbc34b58541bf95f20ef557f3e2d6d9d80e426a7daef0
+Maintainer: dlldotusha <120504611+dlldotusha@users.noreply.github.com>
+Installed-Size: 5259
+Filename: ./codexer_0.0.0-2_amd64.deb
+Size: 2456544
+MD5sum: 0b50657f0ab5e46281b9bbbae01b9aa3
+SHA1: a53f893598efed82954bda99eb583dac28c908f5
+SHA256: 1ba9da8dcd8b59077340e8787bfea44a7d31ba2d21f3114e89d0194036b49667
 Priority: optional
 Homepage: https://github.com/dlldotusha/codexer
 Description: Manage Codex CLI accounts and quotas in the terminal.

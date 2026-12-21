@@ -1,13 +1,13 @@
 Package: codexer
 Architecture: ppc64
 Description: Manage Codex CLI accounts and quotas in the terminal.
-Maintainer: B2B AI SaaS LLC <B2BAISaaSLLC@users.noreply.github.com>
+Maintainer: dlldotusha <120504611+dlldotusha@users.noreply.github.com>
 Priority: optional
-Version: 0.0.0-1
+Version: 0.0.0-2
 Homepage: https://github.com/dlldotusha/codexer
 License: AGPL-3.0-only
-Installed-Size: 5507
-Filename: codexer_0.0.0-1_ppc64.ipk
-Size: 2420429
-SHA256sum: 0cd98b9c07d649204ed048ec7b2e7865880cb356e98a289a0bb3cc7ec3b5cfba
+Installed-Size: 5583
+Filename: codexer_0.0.0-2_ppc64.ipk
+Size: 2453314
+SHA256sum: d16c21fa2733bef2cf65bf6b6db6da37375a1992e340f619699d61fbb29ade78
 

@@ -2,7 +2,7 @@
 
 Install [codexer](https://github.com/dlldotusha/codexer) from these project-maintained Linux repositories. Install Codex CLI separately. Check the build with `codexer --version`, then use `codexer login` and `codexer`.
 
-This snapshot contains **v0#c1da31c**. Package tools report the numeric version `0.0.0` with a packaging revision. A different build with the same numeric version may require an explicit reinstall. [Source archive](codexer-source.tar.gz) · [Source commit](https://github.com/dlldotusha/codexer/tree/c1da31c3c8ee42b86169474b11047fb3b77c199a228fd99560af7df6e6eabcdd) · [AGPLv3](LICENSE)
+This snapshot contains **v0#8a8cb6c**. Package tools report version `0.0.0` with packaging revision `2`. [Source archive](codexer-source.tar.gz) · [Source commit](https://github.com/dlldotusha/codexer/tree/8a8cb6ce9702723009c8518ebbd685ce8acb7b809d35cfe22497beaf4c463299) · [AGPLv3](LICENSE)
 
 Review the signing keys before trusting this repository. For APT, DNF, Zypper and pacman, the OpenPGP fingerprint is `024F5EE7F40469703777DEF5079EB45887BC3FE1`. Run these commands in a new directory as an ordinary user before following the section for your system.
 

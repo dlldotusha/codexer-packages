@@ -1,13 +1,13 @@
 Package: codexer
 Architecture: riscv64_generic
 Description: Manage Codex CLI accounts and quotas in the terminal.
-Maintainer: B2B AI SaaS LLC <B2BAISaaSLLC@users.noreply.github.com>
+Maintainer: dlldotusha <120504611+dlldotusha@users.noreply.github.com>
 Priority: optional
-Version: 0.0.0-1
+Version: 0.0.0-2
 Homepage: https://github.com/dlldotusha/codexer
 License: AGPL-3.0-only
-Installed-Size: 4359
-Filename: codexer_0.0.0-1_riscv64_generic.ipk
-Size: 2262929
-SHA256sum: d6a91fa9cfcaf7d2e63c19818d709c4dd2ac595b7b9cce93d1b12f13ccef7dc1
+Installed-Size: 4426
+Filename: codexer_0.0.0-2_riscv64_generic.ipk
+Size: 2296150
+SHA256sum: 82729c91bdfcf0aedf26c4b9be61658085c678bc008c511572a8166c4ef1cd62
 
